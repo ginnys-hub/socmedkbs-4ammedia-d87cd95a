@@ -38,8 +38,9 @@ describe("team schedule parsing", () => {
       "2026-11-09",
       "2026-11-16",
       "2026-11-23",
+      "2026-11-30",
     ]);
-    expect(schedule.weekKey).toBe("2026-11-23");
+    expect(schedule.weekKey).toBe("2026-11-30");
     expect(schedule.members.find((member) => member.name === "Alona Grace Jose")?.shifts).toEqual([
       "5AM - 2PM",
       "5AM - 2PM",
@@ -53,8 +54,8 @@ describe("team schedule parsing", () => {
       "OFF",
       "1PM - 10PM",
       "1PM - 10PM",
-      "LWOP",
-      "LWOP",
+      "1PM - 10PM",
+      "1PM - 10PM",
       "1PM - 10PM",
       "OFF",
     ]);
@@ -134,16 +135,16 @@ describe("team schedule parsing", () => {
 
     const schedule = await fetchTeamSchedule();
 
-    expect(schedule.weekKey).toBe("2026-11-23");
-    expect(schedule.availableWeeks.at(-1)?.key).toBe("2026-11-23");
+    expect(schedule.weekKey).toBe("2026-11-30");
+    expect(schedule.availableWeeks.at(-1)?.key).toBe("2026-11-30");
     expect(schedule.days.map((day) => day.key)).toEqual([
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-26",
-      "2026-11-27",
-      "2026-11-28",
-      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
     ]);
   });
 
