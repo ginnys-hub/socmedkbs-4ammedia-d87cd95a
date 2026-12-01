@@ -53,8 +53,8 @@ describe("team schedule parsing", () => {
     expect(schedule.members.find((member) => member.name === "Ava Sue Reyes")?.shifts).toEqual([
       "OFF",
       "1PM - 10PM",
-      "1PM - 10PM",
-      "1PM - 10PM",
+      "LWOP",
+      "LWOP",
       "1PM - 10PM",
       "1PM - 10PM",
       "OFF",

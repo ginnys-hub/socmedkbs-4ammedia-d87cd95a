@@ -313,7 +313,7 @@ const NOVEMBER_30_TO_DECEMBER_6 = {
   "CSR - OHA": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
   "CSR - OTHER BRANDS": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
   "Alona Grace Jose": ["5AM - 2PM", "5AM - 2PM", "5AM - 2PM", "5AM - 2PM", "5AM - 2PM", "OFF", "OFF"],
-  "Ava Sue Reyes": ["OFF", "1PM - 10PM", "1PM - 10PM", "1PM - 10PM", "1PM - 10PM", "1PM - 10PM", "OFF"],
+  "Ava Sue Reyes": ["OFF", "1PM - 10PM", "LWOP", "LWOP", "1PM - 10PM", "1PM - 10PM", "OFF"],
   "Jezzalyn Tarranza": ["10AM - 7PM", "10AM - 7PM", "10AM - 7PM", "OFF", "OFF", "10AM - 7PM", "10AM - 7PM"],
   "Jayson Aparece": ["1PM - 10PM", "1PM - 10PM", "OFF", "OFF", "1PM - 10PM", "1PM - 10PM", "1PM - 10PM"],
   "Jessel Lebosada": ["2PM - 11PM", "2PM - 11PM", "2PM - 11PM", "2PM - 11PM", "2PM - 11PM", "OFF", "OFF"],
