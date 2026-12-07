@@ -320,6 +320,18 @@ const NOVEMBER_30_TO_DECEMBER_6 = {
   "Rande Delima": ["10PM - 7AM", "OFF", "OFF", "10PM - 7AM", "10PM - 7AM", "10PM - 7AM", "10PM - 7AM"],
 } as const;
 
+const DECEMBER_7_TO_13 = {
+  "Team Georgina": ["Dec 7, 2026", "Dec 8, 2026", "Dec 9, 2026", "Dec 10, 2026", "Dec 11, 2026", "Dec 12, 2026", "Dec 13, 2026"],
+  "CSR - OHA": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "CSR - OTHER BRANDS": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "Alona Grace Jose": ["5AM - 2PM", "5AM - 2PM", "5AM - 2PM", "5AM - 2PM", "5AM - 2PM", "OFF", "OFF"],
+  "Ava Sue Reyes": ["OFF", "1PM - 10PM", "1PM - 10PM", "1PM - 10PM", "1PM - 10PM", "1PM - 10PM", "OFF"],
+  "Jezzalyn Tarranza": ["10AM - 7PM", "10AM - 7PM", "10AM - 7PM", "OFF", "OFF", "10AM - 7PM", "10AM - 7PM"],
+  "Jayson Aparece": ["1PM - 10PM", "1PM - 10PM", "OFF", "OFF", "1PM - 10PM", "1PM - 10PM", "1PM - 10PM"],
+  "Jessel Lebosada": ["2PM - 11PM", "2PM - 11PM", "2PM - 11PM", "2PM - 11PM", "2PM - 11PM", "OFF", "OFF"],
+  "Rande Delima": ["10PM - 7AM", "OFF", "OFF", "10PM - 7AM", "10PM - 7AM", "10PM - 7AM", "10PM - 7AM"],
+} as const;
+
 const FALLBACK_SCHEDULE_CSV = [
   '"Team Georgina",,"Sep 28, 2026","Sep 29, 2026","Sep 30, 2026","Oct 1, 2026","Oct 2, 2026","Oct 3, 2026","Oct 4, 2026","Oct 5, 2026","Oct 6, 2026","Oct 7, 2026","Oct 8, 2026","Oct 9, 2026","Oct 10, 2026","Oct 11, 2026","Oct 19, 2026","Oct 20, 2026","Oct 21, 2026","Oct 22, 2026","Oct 23, 2026","Oct 24, 2026","Oct 25, 2026","Oct 26, 2026","Oct 27, 2026","Oct 28, 2026","Oct 29, 2026","Oct 30, 2026","Oct 31, 2026","Nov 1, 2026","Nov 2, 2026","Nov 3, 2026","Nov 4, 2026","Nov 5, 2026","Nov 6, 2026","Nov 7, 2026","Nov 8, 2026"',
   '"CSR - OHA","Priority Skill","Mon","Tue","Wed","Thu","Fri","Sat","Sun","Mon","Tue","Wed","Thu","Fri","Sat","Sun","Mon","Tue","Wed","Thu","Fri","Sat","Sun","Mon","Tue","Wed","Thu","Fri","Sat","Sun","Mon","Tue","Wed","Thu","Fri","Sat","Sun"',
@@ -336,7 +348,7 @@ const FALLBACK_SCHEDULE_CSV = [
 ]
   .map((row) => {
     const name = row.match(/^"([^"]*)"/)?.[1];
-    return [NOVEMBER_9_TO_15, NOVEMBER_16_TO_22, NOVEMBER_23_TO_29, NOVEMBER_30_TO_DECEMBER_6].reduce((expandedRow, week) => {
+    return [NOVEMBER_9_TO_15, NOVEMBER_16_TO_22, NOVEMBER_23_TO_29, NOVEMBER_30_TO_DECEMBER_6, DECEMBER_7_TO_13].reduce((expandedRow, week) => {
       const values = name ? week[name as keyof typeof week] : undefined;
       return values ? `${expandedRow},${values.map((value) => `"${value}"`).join(",")}` : expandedRow;
     }, row);
